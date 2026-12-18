@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destiny International Church | Divine Grace Assembly, Sankor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        DIC &middot; Divine Grace Assembly
+      </a>
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        Menu
+      </button>
+      <nav id="main-nav" aria-label="Main navigation" class="nav-links">
+        <a href="index.html" aria-current="page">Live &amp; Replays</a>
+        <a href="connect.html">Prayer &amp; Visit</a>
+        <button type="button" id="theme-toggle" class="btn-secondary">
+          Dark mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Sankor &middot; Service Companion</p>
+        <h1>Destiny International Church &mdash; Divine Grace Assembly</h1>
+        <p class="lead">
+          One mobile-friendly page for service times, livestream access, and
+          recent teaching replays without digging through group chats.
+        </p>
+
+        <div class="next-service-box" aria-live="polite">
+          <span class="badge">Next gathering</span>
+          <h2 id="next-service-name">Checking schedule...</h2>
+          <p id="next-service-countdown" class="countdown">--</p>
+        </div>
+
+        <div class="hero-actions">
+          <a
+            class="btn-primary"
+            id="livestream-link"
+            href="https://facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch Livestream on Facebook
+          </a>
+          <a class="btn-secondary" href="connect.html">
+            Send a prayer request
+          </a>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img
+          src="images/sanctuary.jpg"
+          alt="Congregation gathered inside Destiny International Church Divine Grace Assembly in Sankor"
+        />
+        <figcaption>Weekly services on Wednesdays, Fridays, and Sundays in Sankor.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="schedule-heading" class="schedule-strip">
+      <h2 id="schedule-heading">Weekly Service Times</h2>
+      <div class="schedule-grid">
+        <article class="schedule-card">
+          <h3>Wednesday</h3>
+          <p class="time">7:00 PM &ndash; 8:00 PM</p>
+          <p>Midweek teaching and Bible study</p>
+        </article>
+        <article class="schedule-card">
+          <h3>Friday</h3>
+          <p class="time">7:00 PM &ndash; 8:30 PM</p>
+          <p>Evening prayer and fellowship service</p>
+        </article>
+        <article class="schedule-card">
+          <h3>Sunday</h3>
+          <p class="time" id="sunday-time-text">Starts at 9:00 AM</p>
+          <p>Sunday worship service at Sankor</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="replays-heading" class="replays-section">
+      <div class="section-head">
+        <div>
+          <h2 id="replays-heading">Service Companion &amp; Replays</h2>
+          <p class="muted">Filter recent service outlines by gathering day.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter service replays">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="wednesday">Wednesday</button>
+          <button type="button" class="filter-btn" data-category="friday">Friday</button>
+          <button type="button" class="filter-btn" data-category="sunday">Sunday</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="replay-grid">
+        <article class="card" data-category="wednesday">
+          <img
+            src="images/midweek.jpg"
+            alt="Open Bible and notebook on a table during Wednesday midweek teaching"
+          />
+          <span class="tag">Wednesday &middot; 7:00&ndash;8:00 PM</span>
+          <h3>Midweek Word Study</h3>
+          <p>Follow the scripture outline and recap notes from our Wednesday evening session.</p>
+          <a
+            class="card-link"
+            href="https://facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch on Facebook
+          </a>
+        </article>
+
+        <article class="card" data-category="friday">
+          <img
+            src="images/friday-prayer.jpg"
+            alt="Warm evening lighting inside the auditorium before Friday prayer service"
+          />
+          <span class="tag">Friday &middot; 7:00&ndash;8:30 PM</span>
+          <h3>Friday Prayer Watch</h3>
+          <p>Key prayer points and recorded exhortation from our Friday night gathering.</p>
+          <a
+            class="card-link"
+            href="https://facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch on Facebook
+          </a>
+        </article>
+
+        <article class="card" data-category="sunday">
+          <img
+            src="images/sanctuary.jpg"
+            alt="Main sanctuary prepared for Sunday worship at Divine Grace Assembly Sankor"
+          />
+          <span class="tag">Sunday &middot; 9:00 AM</span>
+          <h3>Sunday Celebration Recap</h3>
+          <p>Catch up on the Sunday sermon summary, announcements, and livestream archive.</p>
+          <a
+            class="card-link"
+            href="https://tiktok.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Clips on TikTok
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Destiny International Church &mdash; Divine Grace Assembly, Sankor</p>
+      <div class="nav-links">
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Facebook (DIC-Sankor Branch)
+        </a>
+        <a
+          href="https://tiktok.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          TikTok (@destiny.int.church)
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

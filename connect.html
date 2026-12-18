@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prayer &amp; Visit | DIC Divine Grace Assembly, Sankor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        DIC &middot; Divine Grace Assembly
+      </a>
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        Menu
+      </button>
+      <nav id="main-nav" aria-label="Main navigation" class="nav-links">
+        <a href="index.html">Live &amp; Replays</a>
+        <a href="connect.html" aria-current="page">Prayer &amp; Visit</a>
+        <button type="button" id="theme-toggle" class="btn-secondary">
+          Dark mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <section aria-labelledby="desk-heading" class="desk-intro">
+      <p class="eyebrow">Digital Follow-Up Desk</p>
+      <h1 id="desk-heading">Prayer Requests &amp; First-Time Visitors</h1>
+      <p class="lead">
+        Instead of paper slips that get misplaced after service, send a prayer
+        request, plan a first visit, or ask a question below.
+      </p>
+    </section>
+
+    <form id="connect-form" class="connect-form" novalidate>
+      <div class="field">
+        <label for="full-name">Full name</label>
+        <input id="full-name" name="fullName" type="text" required />
+      </div>
+
+      <div class="field">
+        <label for="phone-number">Phone / WhatsApp number</label>
+        <input
+          id="phone-number"
+          name="phoneNumber"
+          type="tel"
+          placeholder="024 000 0000"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="request-type">How can we help?</label>
+        <select id="request-type" name="requestType" required>
+          <option value="">Select an option</option>
+          <option value="Prayer request">Prayer request</option>
+          <option value="First-time visit">Plan a first-time visit</option>
+          <option value="Department inquiry">Join a department / unit</option>
+          <option value="Welfare follow-up">Pastoral or welfare follow-up</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="preferred-service">Service you plan to attend (optional)</label>
+        <select id="preferred-service" name="preferredService">
+          <option value="">Not sure yet</option>
+          <option value="Wednesday (7:00 PM – 8:00 PM)">Wednesday (7:00 PM &ndash; 8:00 PM)</option>
+          <option value="Friday (7:00 PM – 8:30 PM)">Friday (7:00 PM &ndash; 8:30 PM)</option>
+          <option value="Sunday (9:00 AM)">Sunday (9:00 AM)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="message">Message or prayer point</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary">Submit request</button>
+      <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+    </form>
+
+    <section aria-labelledby="visit-info" class="visit-box">
+      <h2 id="visit-info">Finding Us in Sankor</h2>
+      <p><strong>Assembly:</strong> Destiny International Church, Divine Grace Assembly</p>
+      <p><strong>Location:</strong> Sankor</p>
+      <p><strong>Midweek services:</strong> Wednesdays (7:00 PM &ndash; 8:00 PM) and Fridays (7:00 PM &ndash; 8:30 PM)</p>
+      <p><strong>Sunday service:</strong> Starts at 9:00 AM</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Destiny International Church &mdash; Divine Grace Assembly, Sankor</p>
+      <div class="nav-links">
+        <a
+          href="https://facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Facebook (DIC-Sankor Branch)
+        </a>
+        <a
+          href="https://tiktok.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          TikTok (@destiny.int.church)
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
